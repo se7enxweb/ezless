@@ -27,6 +27,7 @@ class ezlessInfo
 
         return array( 'Name'      => '<a href="http://www.ezless.org">eZ less</a> extension',
                       'Version'   => '0.1.1',
+                      'Official status'   => 'Community Project',
                       'Copyright' => $eZCopyrightString,
                       'License'   => 'Creative Commons By-Sa 3.0',
                       'Includes the following third-party software' => array( 'Name' => 'Less Css',

@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/ezless",
+    "description": "Visit www.ezless.org for more information Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/ezless",
+    "authors": [
+        {
+            "name": "holzweg",
+            "homepage": "https://github.com/holzweg",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/ezless/issues",
+        "source": "https://github.com/se7enxweb/ezless"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "community" },
+        "installer-name": "ezless",
+        "exponential-extension-name": "ezless",
+        "ezpublish-legacy-extension-name": "ezless"
+    }
+}
